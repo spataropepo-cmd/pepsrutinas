@@ -506,7 +506,7 @@ textarea.fc{resize:vertical;min-height:80px;}
 const CFG = {
   SB_URL: 'https://qdtoezxxmznxcqdrttot.supabase.co',
   SB_KEY: 'sb_publishable_nGA-pDmY8-EMn4NZF5yUnA_WXT5Rmbd',
-  CL_KEY: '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'
+
 };
 
 const SB = window.supabase.createClient(CFG.SB_URL, CFG.SB_KEY);
@@ -1184,7 +1184,7 @@ Incluí exactamente ${days} días. Si algún día es descanso, usá rest:true y 
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'x-api-key': CFG.CL_KEY
+        
       },
       body: JSON.stringify({
         model: 'claude-sonnet-4-20250514',
